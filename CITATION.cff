@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Theoretical Physics, Information Theory & AI Dynamics"
+message: If you use this corpus, cite the relevant preprint PDF and this repository.
+type: dataset
+authors:
+  - family-names: Boyko
+    given-names: Dmitry N.
+    email: dmitry.boyko@gmail.com
+    affiliation: Kemerovo, Russian Federation
+repository-code: https://github.com/DmitryBoyko/Articles
+url: https://github.com/DmitryBoyko/Articles
+abstract: >
+  A cycle of preprints on retrocausal quantum-information cosmology,
+  noncommutative geometry of von Neumann algebras, ultragraph–amplituhedron
+  limits of discrete cognition, and the information-thermodynamic transition
+  of computational substrates.
+keywords:
+  - noncommutative geometry
+  - Wheeler–DeWitt equation
+  - quantum information
+  - Kolmogorov complexity
+  - ultragraphs
+  - amplituhedron
+  - Bekenstein bound
+  - Omega Point
+license: reserved
+date-released: "2026-08-02"

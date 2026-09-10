@@ -1,0 +1,26 @@
+name: Catalog check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pdfs-listed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every PDF must appear in README.md and catalog.yml
+        run: |
+          set -e
+          missing=0
+          for f in *.pdf; do
+            if ! grep -Fq "$f" README.md; then
+              echo "::error file=README.md::Missing from README: $f"
+              missing=1
+            fi
+            if ! grep -Fq "$f" catalog.yml; then
+              echo "::error file=catalog.yml::Missing from catalog.yml: $f"
+              missing=1
+            fi
+          done
+          exit "$missing"

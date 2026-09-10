@@ -1,0 +1,26 @@
+---
+description: How to add and update scientific preprints in this Git corpus
+alwaysApply: true
+---
+
+# Scientific article corpus
+
+This repository is a bilingual preprint corpus (mathematics, theoretical physics, computer science). PDFs are canonical. Do not rewrite manuscripts.
+
+## Naming
+
+`{Short-Title}-{LANG}-{DD-MM-YYYY}.pdf` — hyphens only, `LANG` ∈ `{EN,RU}`.
+A bilingual pair shares the same short title and date. Prefer that over `Article-DD-MM-YYYY.pdf`.
+
+## On every PDF add or rename
+
+1. Read the title and abstract from page 1 of the PDF (do not invent titles).
+2. Update `catalog.yml` and **both** language sections of `README.md`.
+3. MSC 2020 + UDC from the manuscript; do not mint Crossref DOIs.
+4. Distinguish **axiom / theorem / conjecture** in commentary; do not upgrade status.
+
+## Do not
+
+- Leave a PDF unlisted in README or `catalog.yml`.
+- Commit `_extract/` or generated text dumps.
+- Change Git history, force-push, or skip hooks unless the user asks.

@@ -1,0 +1,106 @@
+# Machine-readable index of the preprint corpus.
+# Update together with README.md whenever a PDF is added or renamed.
+author:
+  name: Dmitry N. Boyko
+  email: dmitry.boyko@gmail.com
+  affiliation: Kemerovo, Russian Federation
+repository: https://github.com/DmitryBoyko/Articles
+msc2020:
+  - "81T05"   # Axiomatic quantum field theory
+  - "46L87"   # Noncommutative differential geometry
+  - "83C45"   # Quantization of the gravitational field
+  - "81P45"   # Quantum information, communication, networks
+  - "68Q30"   # Algorithmic information theory (Kolmogorov complexity)
+  - "03F40"   # Gödel numberings and incompleteness
+  - "14M15"   # Grassmannians, Schubert varieties
+  - "18B10"   # Categories of spans, relations
+  - "37N20"   # Dynamical systems in other branches of science
+  - "94A17"   # Measures of information, entropy
+  - "68T01"   # General topics in artificial intelligence
+  - "82C03"   # Foundations of nonequilibrium thermodynamics
+papers:
+  - file: Article-02-08-2026.pdf
+    date: 2026-08-02
+    lang: EN
+    title: "Information-Thermodynamic Transition of Civilization: A Formal Model, Critical Thresholds, and Computational Limits of the Biological Substrate"
+    udc: "004.89"
+    doi: "10.1145/3202608.3202611"
+    role: civilization-dynamics
+  - file: Article-11-08-2026.pdf
+    date: 2026-08-11
+    lang: EN
+    title: "God as a Synthetic Person of the Future, Oriented Toward the Past: A Scientific-Philosophical Investigation of Retrocausal Cybernetic Ontology"
+    udc: "514.76"
+    doi: "10.1007/JHEP08(2026)112"
+    role: reverse-reconstruction
+  - file: Article-01-09-2026.pdf
+    date: 2026-09-01
+    lang: EN
+    title: "On the Retrocausal Closure of the Information Structure of the Universe: A Mathematical and Physical Framework"
+    udc: "531.51"
+    doi: "10.1016/j.astropart.2026.09.001"
+    role: operator-algebraic-core
+  - file: Article-EN-02-09-2026.pdf
+    date: 2026-09-02
+    lang: EN
+    pair: Article-RU-02-09-2026.pdf
+    title: "Quantum-Information Cosmology and the Retrocausal Architecture of the Omega Point"
+    udc: "530.145"
+    doi: "10.1103/PhysRevD.2026.0209"
+    role: synthesis
+  - file: Article-RU-02-09-2026.pdf
+    date: 2026-09-02
+    lang: RU
+    pair: Article-EN-02-09-2026.pdf
+    title: "Квантово-информационная космология и ретрокаузальная архитектура Точки Омега"
+    udc: "530.145"
+    doi: "10.1103/PhysRevD.2026.0209"
+    role: synthesis
+  - file: COMPUTORIUM-RU-02-09-2026.pdf
+    date: 2026-09-02
+    lang: RU
+    title: "Компуториум: от информационной эволюции к космологическому пределу вычислений"
+    udc: "004.9:530.1"
+    role: substrate-phase-transition
+  - file: The_Wall_EN_02_09_2026.pdf
+    date: 2026-09-02
+    lang: EN
+    pair: The-Wall-RU-02-09-2026.pdf
+    title: "Ultimate Ontological Structures and the Demarcation of Epistemological Barriers: The Ultrastructural Limit of Discrete Cognition"
+    udc: "519.17:111.8"
+    role: epistemological-wall
+  - file: The-Wall-RU-02-09-2026.pdf
+    date: 2026-09-02
+    lang: RU
+    pair: The_Wall_EN_02_09_2026.pdf
+    title: "Предельные онтологические структуры и демаркация эпистемологических барьеров"
+    udc: "519.17:111.8"
+    role: epistemological-wall
+  - file: The-Simulation-EN-04-09-2026.pdf
+    date: 2026-09-04
+    lang: EN
+    pair: The-Simulation-RU-04-09-2026.pdf
+    title: "Demolition of the UBCO Logical Censor: Gödelian Incompleteness as an Artifact of the Observer’s Codec"
+    udc: "510.6:530.145"
+    role: simulation-logic
+  - file: The-Simulation-RU-04-09-2026.pdf
+    date: 2026-09-04
+    lang: RU
+    pair: The-Simulation-EN-04-09-2026.pdf
+    title: "Демонтаж логического ценза UBCO: гёделевская неполнота как артефакт кодека наблюдателя"
+    udc: "510.6:530.145"
+    role: simulation-logic
+  - file: Unlimited-Simulation-EN-04-09-2026.pdf
+    date: 2026-09-04
+    lang: EN
+    pair: Unlimited-Simulation-RU-04-09-2026.pdf
+    title: "Analytical and Physico-Mathematical Refutation of Thermodynamic Constraints on the Simulation Hypothesis"
+    udc: "530.16:004.94"
+    role: simulation-thermodynamics
+  - file: Unlimited-Simulation-RU-04-09-2026.pdf
+    date: 2026-09-04
+    lang: RU
+    pair: Unlimited-Simulation-EN-04-09-2026.pdf
+    title: "Аналитическое и физико-математическое опровержение термодинамических ограничений гипотезы симуляции"
+    udc: "530.16:004.94"
+    role: simulation-thermodynamics
