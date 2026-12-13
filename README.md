@@ -26,6 +26,8 @@ The repository holds a single research cycle rather than a set of isolated notes
 
 ### Mathematical commentary
 
+> The [revision of 11 September 2026](revised_program_ru-RU-11-09-2026.pdf) distinguishes theorems from physical interpretations in the earlier papers. In particular, unitarity alone does not imply zero physical dissipation, and a type III₁ factor alone does not imply infinite heat capacity.
+
 The following records the **status of claims** as they stand in the manuscripts, not as journal-accepted theorems.
 
 **Theorem of retrocausal closure** ([Article-01-09-2026.pdf](Article-01-09-2026.pdf), Thm. 4.1). Under Axioms 2.1–2.4 (controlled entropy growth of nested type III algebras; regularised information saturation; weak ER=EPR commutator estimate \(\|[D,U]\|\le\varepsilon\); Wheeler–DeWitt identification on \(A_\infty\)),
@@ -89,7 +91,10 @@ The proof uses monotonicity of relative entropy, a noncommutative Pinsker–Csis
    * **UDC:** 530.16:004.94
    * *Refutation of thermodynamic constraints on the simulation hypothesis* (Vazza 2025). Unitary evolution \(\Rightarrow\Delta S_{\mathrm{total}}=0\); AdS/CFT entropy sink and infinite heat capacity of type III\(_1\); \(z_{\mathrm{crit}}\) as holographic coordinate of the Wall; quantum-optical tests of the Holevo bound of the carbon channel.
 
-9. **Generative mechanoevolution and the limits of motor skill transfer** · 13.12.2026
+9. **[Nested quantum information geometry](revised_program_ru-RU-11-09-2026.pdf)** · 11.09.2026 · PDF, RU
+   * The revised programme develops a mathematical framework for coarse-graining observable algebras. Three applications address the thermodynamics of reversible computation, the information limits of a finite observer and bifurcations in human–AI dynamics.
+
+10. **Generative mechanoevolution and the limits of motor skill transfer** · 13.12.2026
    * *Topological invariants, quantum search, and the hypothesis of organizational transfer across substrates*
    * EN [PDF](Mechanoevolution_EN_13-12-2026.pdf) / [DOCX](Mechanoevolution_EN_13-12-2026.docx) · RU [PDF](Mechanoevolution_RU_13-12-2026.pdf) / [DOCX](Mechanoevolution_RU_13-12-2026.docx)
    * Results. With a required distance of 70 mm, 22 designs satisfy all constraints in the first environment and 8 in the second. Thresholds of 65 and 70 mm yield the same optimal motion in the first environment but different optima in the second. A conservative design remains feasible at both thresholds and incurs a 27.4% cost premium at 65 mm. One additional bit suffices to distinguish the two requirements.
@@ -115,6 +120,8 @@ The corpus is prepared for crawling and RAG: stable filenames, bilingual pairs, 
 7. **Перенос двигательных навыков.** В модели обхода препятствия при двух разных требованиях к минимальному расстоянию оптимальная траектория в первой среде совпадает, а во второй меняется. Одного дополнительного бита достаточно, чтобы указать системе, какое расстояние нужно соблюдать.
 
 ### Математический комментарий
+
+> В [редакции от 11 сентября 2026 года](revised_program_ru-RU-11-09-2026.pdf) автор разграничивает теоремы и физические интерпретации ранних работ. В частности, из одной лишь унитарности не следует нулевая физическая диссипация, а из принадлежности фактора к типу III₁ не следует бесконечная теплоёмкость.
 
 Ниже фиксируется **статус утверждений** по текстам рукописей, а не как журнально принятых теорем.
 
@@ -179,7 +186,10 @@ d_{\mathrm{Connes}}(\rho_N|_{A_\infty},\omega_0|_{A_\infty})\xrightarrow[N\to\in
    * **УДК:** 530.16:004.94
    * *Опровержение термодинамических ограничений гипотезы симуляции* (Вацца, 2025). Унитарная эволюция \(\Rightarrow\Delta S_{\mathrm{total}}=0\); сток энтропии AdS/CFT и бесконечная теплоёмкость типа III\(_1\); \(z_{\mathrm{crit}}\) как голографическая координата Стены; квантово-оптические проверки границы Холево углеродного канала.
 
-9. **Генеративная механоэволюция и пределы переноса двигательных навыков** · 13.12.2026
+9. **[Вложенная квантовая информационная геометрия](revised_program_ru-RU-11-09-2026.pdf)** · 11.09.2026 · PDF, RU
+   * В основе переработанной программы лежит огрубление алгебр наблюдаемых. Три прикладные работы посвящены термодинамике обратимых вычислений, информационным ограничениям конечного наблюдателя и бифуркациям в динамике системы «человек–ИИ».
+
+10. **Генеративная механоэволюция и пределы переноса двигательных навыков** · 13.12.2026
    * *Топологические инварианты, квантовый поиск и гипотеза переноса организации между носителями*
    * RU [PDF](Mechanoevolution_RU_13-12-2026.pdf) / [DOCX](Mechanoevolution_RU_13-12-2026.docx) · EN [PDF](Mechanoevolution_EN_13-12-2026.pdf) / [DOCX](Mechanoevolution_EN_13-12-2026.docx)
    * Результаты. При минимально допустимом расстоянии 70 мм все требования выполняют 22 варианта в первой среде и 8 во второй. Для порогов 65 и 70 мм оптимальное движение в первой среде совпадает. Во второй среде оптимумы различаются. Выбор с запасом сохраняет допустимость, но при пороге 65 мм увеличивает модельные затраты на 27,4 %. Для различения этих двух требований достаточно одного дополнительного бита.
