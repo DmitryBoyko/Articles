@@ -22,6 +22,7 @@ The repository holds a single research cycle rather than a set of isolated notes
 4. **Substrate phase transition.** Informatorium \(\to\) Computorium: a phase parameter \(\eta\) interpolates from passive baryonic matter to a photonic computational continuum, with individual thesauri as local generators of Kolmogorov-irreducible patterns.
 5. **Epistemological wall.** Discrete cognition maps a continuum of amplitudes onto graphs, then onto nested ultragraphs. The pair ultragraph–amplituhedron is argued to be the last lossless combinatorial type available to a carbon observer; further meta-recursion collides with the Bekenstein bound and decoheres into white noise.
 6. **Simulation debates.** Gödel incompleteness of the spectral gap and Landauer–Bekenstein heating arguments are interpreted as artifacts of the observer’s partial trace, not as ontological obstacles to a parent continuum described by a type III\(_1\) factor on the conformal boundary.
+7. **Motor skill transfer.** In a synthetic obstacle avoidance task, two clearance requirements produce the same optimal motion in one environment and different optima in another. One extra bit tells the receiving system which clearance to preserve.
 
 ### Mathematical commentary
 
@@ -88,6 +89,11 @@ The proof uses monotonicity of relative entropy, a noncommutative Pinsker–Csis
    * **UDC:** 530.16:004.94
    * *Refutation of thermodynamic constraints on the simulation hypothesis* (Vazza 2025). Unitary evolution \(\Rightarrow\Delta S_{\mathrm{total}}=0\); AdS/CFT entropy sink and infinite heat capacity of type III\(_1\); \(z_{\mathrm{crit}}\) as holographic coordinate of the Wall; quantum-optical tests of the Holevo bound of the carbon channel.
 
+9. **Generative mechanoevolution and the limits of motor skill transfer** · 13.12.2026
+   * *Topological invariants, quantum search, and the hypothesis of organizational transfer across substrates*
+   * EN [PDF](Mechanoevolution_EN_13-12-2026.pdf) / [DOCX](Mechanoevolution_EN_13-12-2026.docx) · RU [PDF](Mechanoevolution_RU_13-12-2026.pdf) / [DOCX](Mechanoevolution_RU_13-12-2026.docx)
+   * Results. With a required distance of 70 mm, 22 designs satisfy all constraints in the first environment and 8 in the second. Thresholds of 65 and 70 mm yield the same optimal motion in the first environment but different optima in the second. A conservative design remains feasible at both thresholds and incurs a 27.4% cost premium at 65 mm. One additional bit suffices to distinguish the two requirements.
+
 ### Indexing for AI & LLM
 
 The corpus is prepared for crawling and RAG: stable filenames, bilingual pairs, MSC/UDC in `catalog.yml`, and abstracts aligned with page 1 of each PDF.
@@ -106,6 +112,7 @@ The corpus is prepared for crawling and RAG: stable filenames, bilingual pairs, 
 4. **Фазовый переход субстрата.** Информаториум \(\to\) Компуториум: параметр \(\eta\) интерполирует от пассивной барионной материи к фотонному вычислительному континууму; индивидуальные тезаурусы — локальные генераторы колмогоровски несжимаемых паттернов.
 5. **Эпистемологическая стена.** Дискретное познание отображает континуум амплитуд на графы, затем на вложенные ультраграфы. Пара ультраграф–амплитуэдр предлагается как последний без потери сигнала комбинаторный тип углеродного наблюдателя; дальнейшая метарекурсия упирается в предел Бекенштейна и декогерирует в белый шум.
 6. **Симуляционные дискуссии.** Гёделева неполнота спектральной щели и нагрев по Ландауэру–Бекенштейну трактуются как артефакты частичного следа наблюдателя, а не как онтологические препятствия для родительского континуума, описываемого фактором типа III\(_1\) на конформной границе.
+7. **Перенос двигательных навыков.** В модели обхода препятствия при двух разных требованиях к минимальному расстоянию оптимальная траектория в первой среде совпадает, а во второй меняется. Одного дополнительного бита достаточно, чтобы указать системе, какое расстояние нужно соблюдать.
 
 ### Математический комментарий
 
@@ -171,6 +178,11 @@ d_{\mathrm{Connes}}(\rho_N|_{A_\infty},\omega_0|_{A_\infty})\xrightarrow[N\to\in
 8. **[Unlimited-Simulation-RU-04-09-2026.pdf](Unlimited-Simulation-RU-04-09-2026.pdf)** / **[Unlimited-Simulation-EN-04-09-2026.pdf](Unlimited-Simulation-EN-04-09-2026.pdf)** · 04.09.2026
    * **УДК:** 530.16:004.94
    * *Опровержение термодинамических ограничений гипотезы симуляции* (Вацца, 2025). Унитарная эволюция \(\Rightarrow\Delta S_{\mathrm{total}}=0\); сток энтропии AdS/CFT и бесконечная теплоёмкость типа III\(_1\); \(z_{\mathrm{crit}}\) как голографическая координата Стены; квантово-оптические проверки границы Холево углеродного канала.
+
+9. **Генеративная механоэволюция и пределы переноса двигательных навыков** · 13.12.2026
+   * *Топологические инварианты, квантовый поиск и гипотеза переноса организации между носителями*
+   * RU [PDF](Mechanoevolution_RU_13-12-2026.pdf) / [DOCX](Mechanoevolution_RU_13-12-2026.docx) · EN [PDF](Mechanoevolution_EN_13-12-2026.pdf) / [DOCX](Mechanoevolution_EN_13-12-2026.docx)
+   * Результаты. При минимально допустимом расстоянии 70 мм все требования выполняют 22 варианта в первой среде и 8 во второй. Для порогов 65 и 70 мм оптимальное движение в первой среде совпадает. Во второй среде оптимумы различаются. Выбор с запасом сохраняет допустимость, но при пороге 65 мм увеличивает модельные затраты на 27,4 %. Для различения этих двух требований достаточно одного дополнительного бита.
 
 ### Индексация для ИИ и LLM
 

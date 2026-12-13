@@ -104,3 +104,29 @@ papers:
     title: "Аналитическое и физико-математическое опровержение термодинамических ограничений гипотезы симуляции"
     udc: "530.16:004.94"
     role: simulation-thermodynamics
+  - file: Mechanoevolution_EN_13-12-2026.pdf
+    date: 2026-12-13
+    lang: EN
+    pair: Mechanoevolution_RU_13-12-2026.pdf
+    source: Mechanoevolution_EN_13-12-2026.docx
+    title: "Generative mechanoevolution and the limits of motor skill transfer"
+    subtitle: "Topological invariants, quantum search, and the hypothesis of organizational transfer across substrates"
+    role: mechanoevolution
+    abstract: >-
+      Objective. To determine what information must accompany a motion recording if a system with a different physical structure is to reproduce the action and choose an economical way to perform it.
+      Methods. A model of generative mechanoevolution extracts relations between objects from demonstrations and jointly selects a mechanism and its controller. For a planar orbit around an obstacle, we derive exact conditions on orientation, minimum distance, and actuator force. We enumerate 64 designs in each of two environments and simulate a single-layer quantum search circuit on a classical computer.
+      Results. With a required distance of 70 mm, 22 designs satisfy all constraints in the first environment and 8 in the second. Thresholds of 65 and 70 mm yield the same optimal motion in the first environment but different optima in the second. A conservative design remains feasible at both thresholds and incurs a 27.4% cost premium at 65 mm. One additional bit suffices to distinguish the two requirements.
+      Conclusion. A motion can preserve its topology while losing information about its purpose. We propose a test of information retention across successive transfers and specify what further evidence a hypothesis of organizational transmission between physical substrates would require. All numerical results concern a synthetic model.
+  - file: Mechanoevolution_RU_13-12-2026.pdf
+    date: 2026-12-13
+    lang: RU
+    pair: Mechanoevolution_EN_13-12-2026.pdf
+    source: Mechanoevolution_RU_13-12-2026.docx
+    title: "Генеративная механоэволюция и пределы переноса двигательных навыков"
+    subtitle: "Топологические инварианты, квантовый поиск и гипотеза переноса организации между носителями"
+    role: mechanoevolution
+    abstract: >-
+      Цель. Определить, какие сведения о задаче следует передать вместе с записью движения, чтобы система с другим устройством могла воспроизвести действие и самостоятельно выбрать экономичный способ его выполнения.
+      Метод. Предложена модель генеративной механоэволюции, в которой из демонстраций извлекают отношения между объектами, а конструкцию и управление подбирают совместно. Для плоского обхода препятствия выведены точные условия сохранения направления, минимального расстояния и ограничения силы. Проведены полный перебор 64 вариантов в двух средах и классическое моделирование однослойной квантовой схемы поиска.
+      Результаты. При минимально допустимом расстоянии 70 мм все требования выполняют 22 варианта в первой среде и 8 во второй. Для порогов 65 и 70 мм оптимальное движение в первой среде совпадает. Во второй среде оптимумы различаются. Выбор с запасом сохраняет допустимость, но при пороге 65 мм увеличивает модельные затраты на 27,4 %. Для различения этих двух требований достаточно одного дополнительного бита.
+      Вывод. Воспроизведение топологии движения совместимо с утратой сведений о цели. Предложен способ проверить сохранность этих сведений при последовательной смене носителей. Обсуждается, какие дополнительные свидетельства потребовались бы для гипотезы о передаче организации между физическими средами. Все численные результаты относятся к синтетической модели.
